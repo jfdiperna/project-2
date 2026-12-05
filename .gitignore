@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+.idea/
+TestResults/
+# Nunca subir credenciales
+*.json.key
+service-account*.json
+.env
+appsettings.*.local.json
